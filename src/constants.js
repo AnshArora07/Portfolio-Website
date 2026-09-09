@@ -169,22 +169,32 @@ export const SkillsInfo = [
   export const projects = [
     {
       id: 0,
-      title: "GitHub Profile Detective",
+      title: "Tripx- A Travel Tourism Webapp",
       description:
-        "A powerful and user-friendly React.js application designed to uncover and showcase detailed GitHub profile information. Simply enter a GitHub username, and the app fetches comprehensive data, including profile stats, repositories, followers, and contributions. The intuitive interface ensures a seamless experience, making it a must-visit tool for developers and recruiters.",
+        "TripX is a comprehensive travel and tourism web application built using the MERN stack. It allows users to book travel packages, explore destinations, and view estimated prices. Additionally, TripX integrates a weather API to provide real-time weather information for travel destinations, enhancing the user experience..",
       // image: githubdetLogo,
-      tags: ["HTML", "CSS", "JavaScript", "React JS", "API"],
-      github: "https://github.com/codingmastr/GitHub-Profile-Search-App-Using-React-JS",
-      webapp: "https://githubprofiledetective.netlify.app/",
+      tags: ["HTML", "CSS", "JavaScript", "React JS", "API","NodeJs"],
+      github: "https://github.com/AnshArora07/Tripx-WebApp",
+      webapp: "https://tripx-home.onrender.com/",
     },
     {
       id: 1,
-      title: "CS Prep",
+      title: "Billdex - Billing & Inventory Managgement System",
       description:
-        "A full-stack quiz-based platform designed for GATE/UGC NET students to practice previous year questions and create customized tests. The platform offers comprehensive profile stats and detailed results, helping students track and improve their preparation journey effectively.",
+        "Billdex is a Billing & Inventory Management System developed to simplify and automate business operations related to billing, stock management, product tracking, and inventory handling. The system is designed to improve efficiency, reduce manual errors, and provide a smooth experience for managing products, invoices, and inventory records..",
       // image: csprepLogo,
       tags: ["React JS", "Node.js", "MongoDB", "Express", "HTML", "CSS", "JavaScript"],
-      github: "https://github.com/codingmastr/CSPrep",
-      webapp: "https://csprep.netlify.app/",
+      github: "https://github.com/AnshArora07/Billdex-Billing-Inventory-Management-System-2210991290-",
+      webapp: "",
+    },
+    {
+      id: 2,
+      title: "Food Recipe Web App",
+      description:
+        "Your General Food Recipe Website in basic HTML, CSS, Js",
+      // image: csprepLogo,
+      tags: ["HTML", "CSS", "JavaScript"],
+      github: "https://github.com/AnshArora07/Food_Recipe_WebApp",
+      webapp: "https://ansharora07.github.io/Food_Recipe_WebApp/",
     },
   ];  
